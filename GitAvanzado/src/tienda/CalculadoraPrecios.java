@@ -17,7 +17,10 @@ public class CalculadoraPrecios {
 	public static double calcularTotalCompra(double precioUnitario, int cantidad) {
 		return precioUnitario * cantidad;
 	}
-
+	
+    public static void mostrarBienvenida() {
+        System.out.println("Bienvenido a nuestra tienda");
+    }
 	public static void main(String[] args) {
 		double precio = 100;
 		System.out.println("Precio base: " + precio);
