@@ -3,7 +3,7 @@ package tienda;
 public class CalculadoraPrecios {
 
 	public static double calcularIVA(double precio) {
-		return precio * 0.21;
+	    return precio * 0.50;
 	}
 
 	public static double calcularPrecioFinal(double precio) {
@@ -21,6 +21,7 @@ public class CalculadoraPrecios {
     public static void mostrarBienvenida() {
         System.out.println("Bienvenido a nuestra tienda");
     }
+    
 	public static void main(String[] args) {
 		double precio = 100;
 		System.out.println("Precio base: " + precio);
